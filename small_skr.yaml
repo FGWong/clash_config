@@ -656,21 +656,6 @@ proxies:
       path: "/"
       headers:
         Host: "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net."
-  - name: "61111 241 🇩🇪 德国 1.09MB/s"
-    type: "vless"
-    server: "ec7a81g.de15.h1clayd.click"
-    port: 443
-    uuid: "13e6bdfd-d51b-4e57-a40e-b88784cba8bd"
-    udp: true
-    network: "grpc"
-    tls: true
-    reality-opts:
-      public-key: "shUbIWcBJdXaDzO80KqTU9exgMarUCOiiZ56Dwl7XVU"
-      short-id: "7a8e24da4eb2c1b5"
-    servername: "ec7a81g.de15.h1clayd.click"
-    client-fingerprint: "chrome"
-    grpc-opts:
-      grpc-service-name: "43f41cd7fee0"
   - name: "61111 26 🇸🇬 新加坡 1.99MB/s"
     type: "vless"
     server: "54.169.49.130"
@@ -1338,28 +1323,12 @@ proxies:
       path: "/wes"
       headers:
         Host: "JP032012.ssgreen.org"
-  - name: "61114 540 🇪🇸 西班牙 0.70MB/s"
-    type: "trojan"
-    server: "matrix.phonicsindia.mobi"
-    port: 48994
-    password: "Z5lvhmLqSc"
-    udp: true
-    network: "tcp"
-    tls: true
-    servername: "m.microsoft.com"
   - name: "61114 582 🇩🇪 德国 1.05MB/s"
     type: "ss"
     server: "c17b957c5a76ec76.lebufflonfermegroup.us"
     port: 22084
     cipher: "aes-256-gcm"
     password: "3411b0af-589e-40f3-b8d5-d2e04ce19fa9"
-    udp: true
-  - name: "61114 608 🇫🇷 法国 1.00MB/s"
-    type: "ss"
-    server: "dlc.deltapc.digital"
-    port: 11133
-    cipher: "xchacha20-ietf-poly1305"
-    password: "DIr66gXAEt0sTt2NrkDHWq3gix58BR6LdxcNPURi5xk="
     udp: true
   - name: "61114 929 🇯🇵 日本 2.39MB/s"
     type: "anytls"
@@ -1454,3 +1423,100 @@ proxies:
     tls: true
     servername: "hk.catxstar.com"
     skip-cert-verify: true
+  - name: "61115 39 🇲🇽 墨西哥 1.03MB/s"
+    type: "vless"
+    server: "38.95.76.93"
+    port: 443
+    uuid: "c6a1e4e2-79ec-40ee-af39-8c2108e6f05e"
+    udp: true
+    network: "tcp"
+    tls: true
+    reality-opts:
+      public-key: "rsEOeimpWDYomTH1LDjPTMktj39p7yjPPZ1eG16yFRM"
+      short-id: "d78582da98f963c8"
+    servername: "www.amazon.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "61115 79 🇷🇺 俄罗斯 0.82MB/s"
+    type: "vless"
+    server: "46.243.234.17"
+    port: 2053
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
+    udp: true
+    network: "xhttp"
+    tls: true
+    servername: "windytrout.net"
+    client-fingerprint: "firefox"
+    skip-cert-verify: true
+  - name: "61115 176 🇩🇪 德国 0.81MB/s"
+    type: "vless"
+    server: "3.174.189.0"
+    port: 443
+    uuid: "2e69b088-6ef3-417f-8247-125cf257fafd"
+    udp: true
+    network: "xhttp"
+    tls: true
+    servername: "d1b9pmaut2v26v.cloudfront.net"
+    client-fingerprint: "chrome"
+  - name: "61115 257 🇺🇸 美国 0.88MB/s"
+    type: "vless"
+    server: "bl1.nexfile.net"
+    port: 4443
+    uuid: "a35c508f-4d5d-4531-842e-6e9d43c762c0"
+    udp: true
+    network: "xhttp"
+    tls: true
+    servername: "bl1.nexfile.net"
+    client-fingerprint: "chrome"
+  - name: "61115 396 🇫🇷 法国 1.05MB/s"
+    type: "trojan"
+    server: "sclass-01.catcat321.com"
+    port: 20103
+    password: "d7563108-615c-4338-a7bd-77f359869a4a"
+    udp: true
+    network: "tcp"
+    tls: true
+    servername: "hk.catxstar.com"
+  - name: "61115 617 🇪🇸 西班牙 0.67MB/s"
+    type: "vmess"
+    server: "188.114.96.3"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "61115 724 🇯🇵 日本 2.79MB/s"
+    type: "vless"
+    server: "www.777061.xyz"
+    port: 43125
+    uuid: "139c00ef-8920-4493-d6eb-28d3e3372f6e"
+    udp: true
+    network: "tcp"
+  - name: "61115 726 🇸🇬 新加坡 2.12MB/s"
+    type: "ss"
+    server: "47.254.143.251"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "61115 804 🇮🇩 印度尼西亚 0.71MB/s"
+    type: "vmess"
+    server: "104.17.77.77"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    tls: true
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"

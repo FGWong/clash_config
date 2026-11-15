@@ -803,13 +803,6 @@ proxies:
       path: "/"
       headers:
         Host: "ir2.cryptojakiro.com"
-  - name: "61115 17极限白嫖socks5🏳️未知"
-    type: "socks5"
-    server: "23.230.200.152"
-    port: 62000
-    udp: true
-    username: "ug2fbet7"
-    password: "x5i73bx7"
   - name: "61115 18极限白嫖socks5🏳️未知"
     type: "socks5"
     server: "103.184.113.236"

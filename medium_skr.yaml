@@ -615,13 +615,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "3411b0af-589e-40f3-b8d5-d2e04ce19fa9"
     udp: true
-  - name: "61113 10极限白嫖ss🏳️未知"
-    type: "ss"
-    server: "c17b957c5a76ec76.lebufflonfermegroup.us"
-    port: 35025
-    cipher: "aes-128-gcm"
-    password: "3411b0af-589e-40f3-b8d5-d2e04ce19fa9"
-    udp: true
   - name: "61113 11极限白嫖ss🏳️未知"
     type: "ss"
     server: "c17b957c5a76ec76.lebufflonfermegroup.us"
