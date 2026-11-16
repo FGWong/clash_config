@@ -995,26 +995,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "3411b0af-589e-40f3-b8d5-d2e04ce19fa9"
     udp: true
-  - name: "61113 67 🇺🇸 美国 0.89MB/s"
-    type: "vless"
-    server: "156.229.167.109"
-    port: 8443
-    uuid: "eb8c97f7-a154-4442-91b0-54c0d055ad0b"
-    udp: true
-    network: "tcp"
-    tls: true
-    reality-opts:
-      public-key: "4g6gX0ueJap7pY_iTDx23h6bzo3KIOTcFzP1Uacn0QA"
-      short-id: "4ad2e4e660550e43"
-    servername: "github.githubassets.com"
-    client-fingerprint: "chrome"
-  - name: "61113 206 🇧🇦 BA 0.61MB/s"
-    type: "ss"
-    server: "c17b957c5a76ec76.lebufflonfermegroup.us"
-    port: 35192
-    cipher: "aes-128-gcm"
-    password: "3411b0af-589e-40f3-b8d5-d2e04ce19fa9"
-    udp: true
   - name: "61113 243 🇺🇸 美国 1.05MB/s"
     type: "vless"
     server: "wwww.qarvian.ir"
@@ -1260,17 +1240,6 @@ proxies:
     tls: true
     servername: "cdn.akamai.steamstatic.com"
     client-fingerprint: "chrome"
-  - name: "61114 171 🇨🇳 中国 0.98MB/s"
-    type: "vmess"
-    server: "39.108.113.127"
-    port: 10086
-    uuid: "74e07df3-f82a-4791-987f-247c3c395866"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/"
   - name: "61114 415 🇯🇵 日本 1.01MB/s"
     type: "vmess"
     server: "JP032006.ssgreen.org"
@@ -1423,31 +1392,6 @@ proxies:
     tls: true
     servername: "hk.catxstar.com"
     skip-cert-verify: true
-  - name: "61115 39 🇲🇽 墨西哥 1.03MB/s"
-    type: "vless"
-    server: "38.95.76.93"
-    port: 443
-    uuid: "c6a1e4e2-79ec-40ee-af39-8c2108e6f05e"
-    udp: true
-    network: "tcp"
-    tls: true
-    reality-opts:
-      public-key: "rsEOeimpWDYomTH1LDjPTMktj39p7yjPPZ1eG16yFRM"
-      short-id: "d78582da98f963c8"
-    servername: "www.amazon.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-  - name: "61115 79 🇷🇺 俄罗斯 0.82MB/s"
-    type: "vless"
-    server: "46.243.234.17"
-    port: 2053
-    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
-    udp: true
-    network: "xhttp"
-    tls: true
-    servername: "windytrout.net"
-    client-fingerprint: "firefox"
-    skip-cert-verify: true
   - name: "61115 176 🇩🇪 德国 0.81MB/s"
     type: "vless"
     server: "3.174.189.0"
@@ -1520,3 +1464,64 @@ proxies:
       path: "/lMnsZUN4/"
       headers:
         Host: "v2ray1.dozapp.xyz"
+  - name: "61116 148 🇪🇬 埃及 0.61MB/s"
+    type: "ss"
+    server: "dlc.deltapc.digital"
+    port: 11133
+    cipher: "xchacha20-ietf-poly1305"
+    password: "yJlSn9ibBEdjwYrDxpTjxInHWsxX/uG4ZlT9UYqlWvg="
+    udp: true
+  - name: "61116 327 🇮🇹 意大利 0.89MB/s"
+    type: "vmess"
+    server: "47.99.219.144"
+    port: 443
+    uuid: "291b5d4a-19ee-4f22-91df-4dc43850b970"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "61116 334 🇱🇻 拉脱维亚 0.57MB/s"
+    type: "trojan"
+    server: "sclass-00.catcat321.com"
+    port: 20103
+    password: "d9064589-74af-432a-9390-5d8a9da281bf"
+    udp: true
+    network: "tcp"
+    tls: true
+    servername: "hk.catxstar.com"
+    skip-cert-verify: true
+  - name: "61116 536 🇸🇦 沙特阿拉伯 1.02MB/s"
+    type: "ss"
+    server: "52.90.139.219"
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: true
+  - name: "61116 561 🇺🇸 美国 1.07MB/s"
+    type: "vless"
+    server: "zfapi.zalolink.com"
+    port: 47691
+    uuid: "57beeeb0-03fc-4fc9-94da-7604488a7134"
+    udp: true
+    network: "tcp"
+    tls: true
+    reality-opts:
+      public-key: "6PbC7GxOg_YdXya-53llPReUzoU_yknQbkDvI4uorBg"
+      short-id: "2905326a"
+    servername: "m.media-amazon.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "61116 577 🇺🇸 美国 0.74MB/s"
+    type: "vless"
+    server: "168.231.124.135"
+    port: 8443
+    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "v1-24z.pages.dev"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "v1-24z.pages.dev"

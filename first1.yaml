@@ -819,18 +819,6 @@ proxies:
     server: 47.254.169.3
     type: ss
     udp: true
-  - alterId: 0
-    cipher: auto
-    name: 61115 CN-Shenzhen-h-10811312-gegj
-    network: ws
-    port: 10086
-    server: 39.108.113.127
-    tls: false
-    type: vmess
-    udp: true
-    uuid: d50cc563-0c03-4136-899f-85cbc0b02699
-    ws-opts:
-      path: /
   - alpn:
     - h3
     assigned_slot: 4

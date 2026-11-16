@@ -343,20 +343,6 @@ proxies:
       path: "/ws"
       headers:
         Host: "bounded-crammed.video-streams.org"
-  - name: "61104 极限白嫖trojan🏳️未知"
-    type: "trojan"
-    server: "5.75.244.105"
-    port: 443
-    password: "8deb189a-3aed-4865-843b-b72dae954c46"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "api.85s.me"
-    skip-cert-verify: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "api.85s.me"
   - name: "61104 1极限白嫖vless🏳️未知"
     type: "vless"
     server: "2407:cdc0:d010:27bd::"
@@ -685,17 +671,6 @@ proxies:
       path: "/hls/cctv5phd.m3u8"
       headers:
         Host: "guanwang.awsno.com"
-  - name: "61115 1极限白嫖vmess🏳️未知"
-    type: "vmess"
-    server: "39.108.113.127"
-    port: 10086
-    uuid: "d50cc563-0c03-4136-899f-85cbc0b02699"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/"
   - name: "61115 极限白嫖vless🇲🇾马来西亚"
     type: "vless"
     server: "zjmy.zywm.eu.org"
@@ -738,3 +713,76 @@ proxies:
       path: "/"
       headers:
         Host: "ir2.cryptojakiro.com"
+  - name: "61116 极限白嫖vmess🏳️未知"
+    type: "vmess"
+    server: "104.18.42.163"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    tls: true
+    ws-opts:
+      path: "/hls/cctv5phd.m3u8"
+      headers:
+        Host: "guanwang.awsno.com"
+  - name: "61116 2极限白嫖vless🏳️未知"
+    type: "vless"
+    server: "base.hosamobenl.co.uk"
+    port: 443
+    uuid: "667016ca-f02e-4b5f-bfc3-3d8ed81e9bec"
+    udp: true
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "61116 3极限白嫖vmess🏳️未知"
+    type: "vmess"
+    server: "47.99.219.144"
+    port: 443
+    uuid: "291b5d4a-19ee-4f22-91df-4dc43850b970"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "61116 4极限白嫖vless🏳️未知"
+    type: "vless"
+    server: "157.180.98.124"
+    port: 49659
+    uuid: "88a558b1-9645-42f3-89e5-341570d8486d"
+    udp: true
+    network: "tcp"
+    tls: true
+    reality-opts:
+      public-key: "bBVqro8tG6swTNoAkjwUzcu4Ew4N4VcyDHzADcGviCs"
+      short-id: "81959fce"
+    servername: "apple.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "61116 5极限白嫖vless🏳️未知"
+    type: "vless"
+    server: "zfapi.zalolink.com"
+    port: 43149
+    uuid: "57beeeb0-03fc-4fc9-94da-7604488a7134"
+    udp: true
+    network: "tcp"
+    tls: true
+    reality-opts:
+      public-key: "cvong7paE8XIzzbKWgV5iUruP1pBqI2IhMuBHc8c0UE"
+      short-id: "15aa0ad4"
+    servername: "psstatic.cdn.bcebos.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "61116 6极限白嫖vless🏳️未知"
+    type: "vless"
+    server: "196.245.52.187"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    network: "tcp"
+    tls: true
+    reality-opts:
+      public-key: "UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY"
+      short-id: "ba2a3dce62b99092"
+    servername: "04535dt.us8.h1clayd.click"
+    client-fingerprint: "firefox"

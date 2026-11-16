@@ -207,15 +207,6 @@ proxies:
     network: "tcp"
     tls: true
     servername: "cm.g.doubleclick.net"
-  - name: "61102 4极限白嫖trojan🏳️未知"
-    type: "trojan"
-    server: "ench-snet-app.w-ctrip.cn"
-    port: 22100
-    password: "b17e9b52db9623bd6c16eea3d7adb5b3"
-    udp: true
-    network: "tcp"
-    tls: true
-    servername: "cm.g.doubleclick.net"
   - name: "61102 5极限白嫖trojan🏳️未知"
     type: "trojan"
     server: "ench-snet-app.w-ctrip.cn"
@@ -296,20 +287,6 @@ proxies:
       path: "/danfeng?ed=2560"
       headers:
         Host: "t5pmr.mail-node.gfw.kdns.fr"
-  - name: "61104 极限白嫖trojan🏳️未知"
-    type: "trojan"
-    server: "5.75.244.105"
-    port: 443
-    password: "8deb189a-3aed-4865-843b-b72dae954c46"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "api.85s.me"
-    skip-cert-verify: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "api.85s.me"
   - name: "61104 1极限白嫖vless🏳️未知"
     type: "vless"
     server: "2407:cdc0:d010:27bd::"
@@ -458,16 +435,6 @@ proxies:
     servername: "7aa271t.es1.h1clayd.click"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
-  - name: "61112 1极限白嫖trojan🏳️未知"
-    type: "trojan"
-    server: "sclass-c2.catcat321.com"
-    port: 20051
-    password: "d9064589-74af-432a-9390-5d8a9da281bf"
-    udp: true
-    network: "tcp"
-    tls: true
-    servername: "hk.catxstar.com"
-    skip-cert-verify: true
   - name: "61113 1极限白嫖vmess🏳️未知"
     type: "vmess"
     server: "172.64.145.93"
@@ -659,17 +626,6 @@ proxies:
       path: "/hls/cctv5phd.m3u8"
       headers:
         Host: "guanwang.awsno.com"
-  - name: "61115 1极限白嫖vmess🏳️未知"
-    type: "vmess"
-    server: "39.108.113.127"
-    port: 10086
-    uuid: "d50cc563-0c03-4136-899f-85cbc0b02699"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/"
   - name: "61115 2极限白嫖vless🏳️未知"
     type: "vless"
     server: "zfapi.zalolink.com"
@@ -719,13 +675,6 @@ proxies:
     udp: true
     username: "DJy1T0dt"
     password: "sZnD8GTz"
-  - name: "61115 6极限白嫖socks5🏳️未知"
-    type: "socks5"
-    server: "23.230.200.36"
-    port: 62000
-    udp: true
-    username: "uoca86uz"
-    password: "84tmvo2o"
   - name: "61115 7极限白嫖socks5🏳️未知"
     type: "socks5"
     server: "94.194.166.52"
@@ -782,13 +731,6 @@ proxies:
     udp: true
     username: "DJy1T0dt"
     password: "sZnD8GTz"
-  - name: "61115 15极限白嫖socks5🏳️未知"
-    type: "socks5"
-    server: "23.230.200.70"
-    port: 62000
-    udp: true
-    username: "uuxvxc1w"
-    password: "aecxrj9p"
   - name: "61115 3极限白嫖vless🏳️未知"
     type: "vless"
     server: "ir2.cryptojakiro.com"
@@ -831,3 +773,212 @@ proxies:
     udp: true
     username: "kingstar123"
     password: "kingstar123++"
+  - name: "61116 极限白嫖vmess🏳️未知"
+    type: "vmess"
+    server: "104.18.42.163"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    tls: true
+    ws-opts:
+      path: "/hls/cctv5phd.m3u8"
+      headers:
+        Host: "guanwang.awsno.com"
+  - name: "61116 极限白嫖http🏳️未知"
+    type: "http"
+    server: "104.129.203.85"
+    port: 9480
+    tls: false
+  - name: "61116 极限白嫖trojan🏳️未知"
+    type: "trojan"
+    server: "sclass-b1.catcat321.com"
+    port: 20051
+    password: "d7563108-615c-4338-a7bd-77f359869a4a"
+    udp: true
+    network: "tcp"
+    tls: true
+    servername: "hk.catxstar.com"
+  - name: "61116 极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "91.107.179.68"
+    port: 10809
+    udp: true
+  - name: "61116 1极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "221.133.22.195"
+    port: 62000
+    udp: true
+    username: "KUs4xRXd"
+    password: "480w0Yy4"
+  - name: "61116 2极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "87.83.236.228"
+    port: 62000
+    udp: true
+    username: "ks8783236c597"
+    password: "-D3s0GRfhYcd9Z4vaBy04ina"
+  - name: "61116 4极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "94.194.164.203"
+    port: 62000
+    udp: true
+    username: "rVkkraqT"
+    password: "2j7CCZQb"
+  - name: "61116 2极限白嫖vless🏳️未知"
+    type: "vless"
+    server: "base.hosamobenl.co.uk"
+    port: 443
+    uuid: "667016ca-f02e-4b5f-bfc3-3d8ed81e9bec"
+    udp: true
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "61116 3极限白嫖vmess🏳️未知"
+    type: "vmess"
+    server: "47.99.219.144"
+    port: 443
+    uuid: "291b5d4a-19ee-4f22-91df-4dc43850b970"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "61116 6极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "103.14.164.202"
+    port: 42000
+    udp: true
+    username: "route164JIa2CBPxfy"
+    password: "VAwyJQX0iKMJiyCw5UVK9wGH"
+  - name: "61116 7极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "221.133.22.51"
+    port: 62000
+    udp: true
+    username: "KUs4xRXd"
+    password: "480w0Yy4"
+  - name: "61116 13极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "103.184.113.84"
+    port: 62000
+    udp: true
+    username: "qT46DZLv"
+    password: "jHsK2gqs"
+  - name: "61116 14极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "87.83.236.186"
+    port: 62000
+    udp: true
+    username: "ks8783236c597"
+    password: "-D3s0GRfhYcd9Z4vaBy04ina"
+  - name: "61116 15极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "216.132.114.27"
+    port: 62000
+    udp: true
+    username: "JzufiJ62"
+    password: "75bPoRcB"
+  - name: "61116 4极限白嫖vless🏳️未知"
+    type: "vless"
+    server: "157.180.98.124"
+    port: 49659
+    uuid: "88a558b1-9645-42f3-89e5-341570d8486d"
+    udp: true
+    network: "tcp"
+    tls: true
+    reality-opts:
+      public-key: "bBVqro8tG6swTNoAkjwUzcu4Ew4N4VcyDHzADcGviCs"
+      short-id: "81959fce"
+    servername: "apple.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "61116 5极限白嫖vless🏳️未知"
+    type: "vless"
+    server: "zfapi.zalolink.com"
+    port: 43149
+    uuid: "57beeeb0-03fc-4fc9-94da-7604488a7134"
+    udp: true
+    network: "tcp"
+    tls: true
+    reality-opts:
+      public-key: "cvong7paE8XIzzbKWgV5iUruP1pBqI2IhMuBHc8c0UE"
+      short-id: "15aa0ad4"
+    servername: "psstatic.cdn.bcebos.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "61116 19极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "203.84.138.59"
+    port: 62000
+    udp: true
+    username: "9tcjLp2W"
+    password: "RRWtX6XP"
+  - name: "61116 20极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "144.225.47.106"
+    port: 42000
+    udp: true
+    username: "DJy1T0dt"
+    password: "sZnD8GTz"
+  - name: "61116 21极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "216.132.114.194"
+    port: 62000
+    udp: true
+    username: "utdr8wvs"
+    password: "7i1dheg6"
+  - name: "61116 22极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "103.14.164.126"
+    port: 42000
+    udp: true
+    username: "route164JIa2CBPxfy"
+    password: "VAwyJQX0iKMJiyCw5UVK9wGH"
+  - name: "61116 6极限白嫖vless🏳️未知"
+    type: "vless"
+    server: "196.245.52.187"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    network: "tcp"
+    tls: true
+    reality-opts:
+      public-key: "UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY"
+      short-id: "ba2a3dce62b99092"
+    servername: "04535dt.us8.h1clayd.click"
+    client-fingerprint: "firefox"
+  - name: "61116 23极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "69.55.49.177"
+    port: 38182
+    udp: true
+  - name: "61116 24极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "69.17.68.66"
+    port: 62000
+    udp: true
+    username: "u_rf917a7"
+    password: "5l003o6mv3"
+  - name: "61116 25极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "23.230.200.154"
+    port: 62000
+    udp: true
+    username: "utzc2qel"
+    password: "npnzm1u1"
+  - name: "61116 27极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "23.230.200.136"
+    port: 62000
+    udp: true
+    username: "uqywawrz"
+    password: "tta09q3b"
+  - name: "61116 28极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "69.16.157.244"
+    port: 1080
+    udp: true
+    username: "ufCobhydz4Wd"
+    password: "JdFlrZhqHP"
