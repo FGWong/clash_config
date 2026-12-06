@@ -24,7 +24,7 @@ proxies:
   tfo: false
   tls: true
   type: vless
-  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a2
+  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a9
   ws-opts:
     headers:
       Host: ef.fugang.dpdns.org
@@ -54,7 +54,7 @@ proxies:
   tfo: false
   tls: true
   type: vless
-  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a2
+  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a9
   ws-opts:
     headers:
       Host: ef.fugang.dpdns.org
@@ -84,7 +84,7 @@ proxies:
   tfo: false
   tls: true
   type: vless
-  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a2
+  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a9
   ws-opts:
     headers:
       Host: ef.fugang.dpdns.org
@@ -114,7 +114,7 @@ proxies:
   tfo: false
   tls: true
   type: vless
-  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a2
+  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a9
   ws-opts:
     headers:
       Host: ef.fugang.dpdns.org
@@ -144,7 +144,7 @@ proxies:
   tfo: false
   tls: true
   type: vless
-  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a2
+  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a9
   ws-opts:
     headers:
       Host: ef.fugang.dpdns.org
@@ -159,7 +159,7 @@ proxies:
   tfo: false
   tls: true
   type: vless
-  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a2
+  uuid: e4f949dd-4b1d-48e9-8e30-f90029e105a9
   ws-opts:
     headers:
       Host: ef.fugang.dpdns.org

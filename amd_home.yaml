@@ -1,16 +1,4 @@
 proxies:
-  - name: "61028 SG-auto"
-    type: "vless"
-    server: "v.toe.qd.je"
-    port: 443
-    uuid: "cf68b35d-7f43-4331-bab0-b453e9b91014"
-    tls: true
-    servername: "fiber-89-67.toc.dpdns.org"
-    network: "ws"
-    ws-opts:
-      path: "/vplaetshs"
-      headers:
-        Host: "fiber-89-67.toc.dpdns.org"
   - name: "61029 Residential & Quality"
     type: "vless"
     server: "x.toe.qd.je"
@@ -23,18 +11,6 @@ proxies:
       path: "/vplaetshs"
       headers:
         Host: "fiber-89-67.toc.dpdns.org"
-  - name: "61031 RU-slow"
-    type: "vless"
-    server: "z.toe.qd.je"
-    port: 443
-    uuid: "d756af44-dbc4-42b3-83b2-67b2fccb84b1"
-    tls: true
-    servername: "fiber-13-zx.toc.dpdns.org"
-    network: "ws"
-    ws-opts:
-      path: "/vplaetshs"
-      headers:
-        Host: "fiber-13-zx.toc.dpdns.org"
   - name: "61101 Cellular Test"
     type: "vless"
     server: "y.toe.qd.je"
@@ -47,203 +23,11 @@ proxies:
       path: "/vplaetshs"
       headers:
         Host: "fiber-89-67.toc.dpdns.org"
-  - name: "61112 Residential & Quality"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1100
-    uuid: "2433ce90-12bf-42a5-a010-85beeafc9e58"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 US-auto"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1003
-    uuid: "907a4860-ac14-41be-b68e-ec7a439ffb92"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 AU-auto"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1001
-    uuid: "8b048c18-da12-4055-848b-4d2812780372"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 UK-auto"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1002
-    uuid: "775ea8e4-e154-4f33-a34f-86b17f5af6af"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 JP-fiber"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1101
-    uuid: "5f7c6729-1373-45e0-84ec-f38c0af00c21"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 KR-fiber"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1102
-    uuid: "96abb4da-f6e4-40e3-9ac8-0f924ad0a5ec"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 JP-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1200
-    uuid: "f4606ce5-c5d4-4624-8203-e89fbb31b9b0"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 KR-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1201
-    uuid: "f7da0ed3-e2fa-44ed-a070-3f7e8624df16"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 CA-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1300
-    uuid: "ac6849cf-1875-419e-8d42-2f2fc1ca609f"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 TH-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1301
-    uuid: "666b263b-a62c-499d-a2a9-af42bb8e32c2"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
   - name: "61112 JP-F01"
     type: "vless"
     server: "dt.toe.qd.je"
     port: 1501
     uuid: "5b7d8493-0aa8-49a3-a06d-5a2dd56ec9da"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 UK-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1600
-    uuid: "e963537a-444f-4a0c-a08f-d1f95af798fc"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 AU-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2000
-    uuid: "ed3c86d1-306e-469b-af8d-628bc0da49aa"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 BR-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2001
-    uuid: "f9e6268a-aeb7-438a-99e9-07cdeb1f50f7"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 UG-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2002
-    uuid: "f1674d8e-69c4-4fe6-abca-06238816fa45"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 KR-F01"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2006
-    uuid: "3e737ae4-c44d-468b-9f55-f071c56492b9"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 JP-F02"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2007
-    uuid: "1770f358-0e4c-410a-8fa5-35ae7692689f"
     flow: "xtls-rprx-vision"
     tls: true
     servername: "www.microsoft.com"
@@ -263,18 +47,6 @@ proxies:
     reality-opts:
       public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
       short-id: "cdba94063c08331c"
-  - name: "61112 MA-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2100
-    uuid: "f40b4cd8-10e9-4c6f-8cc1-0e4b150c13fb"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
   - name: "61112 KR-F02"
     type: "vless"
     server: "dt.toe.qd.je"
@@ -287,431 +59,1139 @@ proxies:
     reality-opts:
       public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
       short-id: "cdba94063c08331c"
-  - name: "61112 TH-F01"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2104
-    uuid: "8e7c37c1-f6aa-442a-a723-dcdf99dd73e2"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 VN-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2105
-    uuid: "25a88836-987f-4972-b2c1-1fb7a53c8697"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 CA-F01"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2109
-    uuid: "077e404a-5d87-4c37-85d2-abf6f1ae04f4"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 SG-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2309
-    uuid: "9f4fe291-ab83-464c-a6f9-31db0aabe6a1"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 US-F03"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2302
-    uuid: "487035ad-ba31-4704-8f6b-aba80c523f57"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 AR-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2312
-    uuid: "b565e23f-14c1-4572-a370-7be49836b988"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 AE-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2315
-    uuid: "b21bb17f-c61e-460c-9e2c-ea12befde50b"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 NO-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2314
-    uuid: "8173e540-fd72-4dbf-954d-891034aab539"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 KR-FFF"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2304
-    uuid: "431c07cb-f7bb-4963-989e-d0bb1ad44bc3"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61112 MX-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2313
-    uuid: "80aab0ba-d855-474f-afeb-b3335e1e5b97"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61113 RU-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1401
-    uuid: "db744c61-6054-412d-b843-06d6590f0d71"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61113 MA-auto"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1103
-    uuid: "5aa172be-6d2d-436c-892b-66a7e00a6742"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61113 US-F05"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2317
-    uuid: "cc79fe82-50aa-4a16-a58a-f48a9d5c3b33"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61113 MY-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2004
-    uuid: "e9d8608d-6232-42ed-844a-3157e84e7e87"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61113 PH-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2310
-    uuid: "ce6e615f-afff-43ff-889c-1cc168ab6746"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61113 PT-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2307
-    uuid: "d61fec73-30d7-48f2-af35-26461ba8e28f"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61113 JP-FFF"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2305
-    uuid: "e554cc44-a6a8-4ba7-9e1a-17a0523bed08"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 TW-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2009
-    uuid: "4997511f-7bed-4c4b-be35-de4f933ffd96"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 JP-F03"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2103
-    uuid: "7c2443df-b88c-48ac-90ba-426022b0fbd3"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 KR-F03"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2107
-    uuid: "c0d670e1-3cd7-42c1-8fb4-5f469bd57e49"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 ID-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2108
-    uuid: "78fe1e5f-b654-4330-bd55-080e475dc631"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 SE-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2316
-    uuid: "b84ec911-67ac-4bec-acc7-7ed0d4d5df8c"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 SN-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2301
-    uuid: "b486cb79-6a3c-45cd-9055-8fbd64f84dd0"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 US-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1400
-    uuid: "69095d6f-2971-43ee-a3d4-7911e3b7055d"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 US-F01"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1500
-    uuid: "22381dae-283a-4bc8-84ae-eae48d6b62c4"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 VE-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2005
-    uuid: "44d441ac-4524-4afc-8490-50eb09a1042b"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 US-F04"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2303
-    uuid: "67280182-0c18-4339-9240-3e8877d540e9"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 PL-auto"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1601
-    uuid: "634ec573-2786-4fa3-a5db-96e676c0689a"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 EG-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2101
-    uuid: "4ac0cab6-63c6-415a-b3a8-89d2b6fd6573"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 FR-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2003
-    uuid: "00a46eb8-296c-491e-8a93-2dfb1c660857"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 HK-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2106
-    uuid: "3cfce68c-fdbd-460a-8543-572631aaa600"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 UA-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2308
-    uuid: "14c8c43b-34b3-4698-b45b-310ebfb6ac2f"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 US-F02"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2300
-    uuid: "c0deb70e-5a66-42ba-bf89-610cb8587762"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61114 US-FFF"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 1000
-    uuid: "9ef3e5a3-39a8-4be1-ab60-b868958e3ac0"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61115 GR-slow"
-    type: "vless"
-    server: "dt.toe.qd.je"
-    port: 2311
-    uuid: "687cfbed-d4c0-4de2-a903-5002a291b5e6"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
-      short-id: "cdba94063c08331c"
-  - name: "61115 TR-slow"
+  - name: "61116 TR-slow"
     type: "vless"
     server: "dt.toe.qd.je"
     port: 2306
-    uuid: "546f6ed0-d280-4bcd-a22b-363d8eb16027"
+    uuid: "eb0c1aeb-fb39-4788-a9e5-9550d8c41cbc"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61117 KR-F03"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 2107
+    uuid: "befb1941-09e4-47a2-9733-68922d10e3a9"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61117 EG-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 2101
+    uuid: "f933aa91-29e4-4e7c-83c6-9c162cf6c4c4"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61118 US-FFF"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 1000
+    uuid: "9509fbda-2bf9-4440-8b54-69c94e86867c"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61119 MA-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 2100
+    uuid: "3dd4fe52-9151-45b3-8f83-4dbf9fca441b"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61119 US-F04"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 2303
+    uuid: "24eff211-9f96-4f6b-a1d0-0c54d0c71995"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61122 CA-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 1300
+    uuid: "02721edf-6c7e-4b5b-9ace-66f451092052"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61123 SE-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 2316
+    uuid: "84354970-573d-4c9c-a0b8-536468fe9719"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61124 UK-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 1600
+    uuid: "1d9a2ecd-22a6-4fbe-990c-342526cff163"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61124 JP-fiber"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 1101
+    uuid: "54a3f5df-ab8d-49c8-924e-37645218af65"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61124 JP-F03"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 2103
+    uuid: "4107b52a-9ee4-4aac-99e1-f1ea02cf05ca"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61124 ID-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 2108
+    uuid: "e9c16e62-d28b-4b07-82ee-786a5d3e1ce4"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61125 FR-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 2003
+    uuid: "e170bfd0-fa5b-4901-a0dc-2a0d67bbe51a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61126 US-F02"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 2300
+    uuid: "0e1db714-a800-49a0-9a95-ce9c8e12fccd"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61127 HK-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 2106
+    uuid: "2c05eac6-24ad-4ed2-afd9-41bfef879465"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61128 JP-FFF"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 2305
+    uuid: "a3101cd5-b68e-46a4-9c20-7da141490fce"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61129 KR-F01"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 2006
+    uuid: "d39016a6-c315-44fb-8876-dd8d15f68298"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61130 FI-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6316
+    uuid: "d23f49db-a08c-404b-b346-92cdd87b2de7"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61130 KG-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6301
+    uuid: "8fb9d97c-32a8-4bf4-8b2a-5a2315c46003"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61130 US-F03"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6302
+    uuid: "7f99700e-6f10-4cab-b879-75c3cc3c2254"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61130 CA-F01"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6109
+    uuid: "cf10cefe-1463-4276-bb45-884047a89104"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61130 TW-F01"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5000
+    uuid: "d28a6fda-9aea-4091-b815-8ed0c6399062"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61130 TR-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6306
+    uuid: "fdc0e116-5ecd-4e2f-abc9-ef6dc4bb0797"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61130 JP-Tokyo"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6305
+    uuid: "63a91461-4bd0-47bb-9694-4077787b3fa9"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 Residential & Quality"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 5100
+    uuid: "5eef3f7d-12f3-4070-8749-6e7131a9324d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 UK-auto"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5002
+    uuid: "f25ab78b-9170-46ef-aa2c-7fb3ad0e2c6b"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 TH-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5301
+    uuid: "2157f647-79d9-4b78-8c6f-2e76a4252119"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 AU-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6000
+    uuid: "c3a61070-42c0-43a6-9a4a-c06374edd935"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 MX-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6313
+    uuid: "a6d59636-f5f8-4d3a-a1b6-0e37718f0725"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 US-T4"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6361
+    uuid: "79d52331-e1b8-4455-81bd-298becb98e2d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 US-T6"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6363
+    uuid: "aeac1547-acff-4c24-87de-122b46aea6cc"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 US-T8"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6367
+    uuid: "dba3b3e7-4b78-4633-b221-b4d45be41adf"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 SA-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6307
+    uuid: "93a0aaa6-c877-4875-b3cb-34846fbedce2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 KZ-slow"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6351
+    uuid: "c55ea7b4-8fd8-4d8d-b677-fdb90db9b0dc"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 EG-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6101
+    uuid: "0fbc11d5-41b3-4ed4-bdd7-0f3d173f4ee1"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 JP-fiber"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5101
+    uuid: "afcff0c6-d06a-4787-adf1-d2c5d83819a4"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 CA-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5300
+    uuid: "c7c38dce-45b1-4edd-ae56-d14fc618e24a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61201 KR-Seoul"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6304
+    uuid: "fd9ef77b-8c6b-4838-a444-119ff34d82cb"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 JP-F01"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5501
+    uuid: "b51ee7a5-f016-4486-a086-e4ef15a82e2d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 UG-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6002
+    uuid: "1429c63f-8a5d-4ba6-97ce-0286870d7a01"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 JP-F02"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6007
+    uuid: "5a5232d3-b8b4-46cf-9a34-b6be1028805a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 PH-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6310
+    uuid: "d917ca0d-eb0e-4de8-8b69-e00600422f39"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 US-F02"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6300
+    uuid: "c3d862c2-a678-4799-be77-5f4479d14dca"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 CL-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6303
+    uuid: "c84389e5-5886-4d5c-ba3c-facb777f515d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 NO-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6314
+    uuid: "3501ef26-cb1b-4075-9701-e166a5d19367"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 SE-slow"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6350
+    uuid: "9465624f-adbf-49fd-8912-03a95364283a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 MY-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6004
+    uuid: "019a3bc6-8086-4648-9c5b-14fcf5c52209"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 AR-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6312
+    uuid: "7eb0da6e-f776-46d0-853c-87b69673901a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 AU-auto"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5001
+    uuid: "6640316f-973c-4375-8517-a85b72ebb392"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 MA-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6100
+    uuid: "78aedb2e-a65a-4300-a016-7481a8be5d6a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 BO-slow"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6104
+    uuid: "132b6d61-ee09-46ff-a946-bee51386e420"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 HK-F01"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5103
+    uuid: "2129224d-01fc-4925-a887-72bf975195af"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 CO-slow"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6362
+    uuid: "19d212b4-668d-4feb-8dbb-47d4464ae2d3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 US-auto"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 5003
+    uuid: "6a591d3d-1873-4bd4-be1d-8ca93b606ec7"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 KR-fiber"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5102
+    uuid: "a15a444b-fca5-4e23-9c74-590090cc6b0d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 JP-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5200
+    uuid: "87846c3d-a261-486d-b038-9801b4db3730"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 KR-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5201
+    uuid: "96cac275-59a4-4fb5-977e-52242ca2076f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 NL-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6005
+    uuid: "1d75c28c-6eb2-4ca8-8c16-10f4dc1f7db5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 IN-auto"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6008
+    uuid: "1248df01-810f-4ac8-adb5-0a08b59340a6"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 BY-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6308
+    uuid: "41dcf3cb-e4a6-4c97-8da4-6b856ce2c69c"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 US-California"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6317
+    uuid: "4e820532-0436-4fc4-aa28-c591fc00270d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 HU-slow"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6352
+    uuid: "11e17138-13af-487e-99f6-09d3589ce24d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61202 US-T2"
+    type: "vless"
+    server: "dtt4.toe.qd.je"
+    port: 6366
+    uuid: "da443bcc-72a0-4156-a2fb-2a67751897e5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 PL-auto"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5601
+    uuid: "ed5a4c5a-704a-496a-9006-284a88f0f2c5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 BR-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6001
+    uuid: "fd1bd99e-5054-45ce-b390-5995270b74f3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 IT-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6009
+    uuid: "6f3f2b1b-34ba-4a00-b8b7-928133c7e4af"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 KR-F02"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6102
+    uuid: "8e6572c2-7cb0-454c-bcb5-47a37f3a9e6d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 JP-Osaka"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6103
+    uuid: "4576afc9-82ed-43e9-a2a1-cc4b209d67e8"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 VN-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6105
+    uuid: "4c16ce85-85f6-4453-a511-dbe8c79429f0"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 SG-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6309
+    uuid: "73395552-61ee-4b5c-8dee-36844954193a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 KR-F01"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6006
+    uuid: "7b66aa29-26da-4238-bd3e-f66a658912bf"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 KR-Gyeonggi"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6107
+    uuid: "b3b419f5-f9ce-40db-923f-4c174620405f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 RU-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5401
+    uuid: "ab3ad120-d0f4-4e01-b953-d13d798c7997"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 UK-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5600
+    uuid: "bf8f5d6a-112a-48c3-9cd3-4237eb7d83c2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61203 ID-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6108
+    uuid: "8aab8b07-4f65-44eb-b77c-a740caa39580"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 Residential & Quality"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6400
+    uuid: "2b5b2841-393f-45c2-9822-d808a7f6fdf8"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 CA-STBY"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6401
+    uuid: "8a072ada-73b4-4ffc-9e27-b9da538ad3bb"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 AU-STBY"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6402
+    uuid: "7577ba1a-d4bd-43c0-91a3-93bcdd650285"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 UK-STBY"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6403
+    uuid: "ae86ae87-c87b-4471-aa15-217e80db5b7a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 KR-STBY"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6407
+    uuid: "d331131c-a634-4f65-90d7-3bd978b7bf7d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 TR-STBY"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6408
+    uuid: "47a48398-5447-4a7c-bc51-da0342546edd"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 PE-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6370
+    uuid: "a2a87c48-c666-4eba-a202-12017508bb51"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 UA-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6371
+    uuid: "2a00d303-434c-46bc-ab03-6075b70aa92e"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 TW-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6372
+    uuid: "d9c27979-23df-4f33-8c4d-665637fba7d4"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 DK-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6376
+    uuid: "ae613761-11a2-433d-a9d6-366bc53f97bb"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 TH-T1"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6377
+    uuid: "37e116d8-512d-489a-9720-1ba17da15465"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 KR-T1"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6378
+    uuid: "0ed3e033-474e-406e-9e27-55f5c3e85b59"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 JP-T1"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6379
+    uuid: "7fd6f5fc-a39a-4bdf-9fd9-88afff6eed87"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 FR-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6003
+    uuid: "ead2c63d-2572-4aca-b997-57814a3e98fb"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 NZ-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6106
+    uuid: "2bc6c6d5-a4cd-4382-8e75-d77f2184e356"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61204 PT-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6375
+    uuid: "8d23118f-af78-4c46-92d8-ee24652b6306"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61205 US-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5400
+    uuid: "e107c8d3-01c6-4742-9712-c5e8977330bc"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61205 US-F01"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 5500
+    uuid: "a2498d8c-1d45-4707-8c65-f82d8b61371e"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61205 AE-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6315
+    uuid: "0546fd3e-595d-4506-9510-0d1a0a4cdad8"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY"
+      short-id: "cdba94063c08331c"
+  - name: "61206 IL-slow"
+    type: "vless"
+    server: "dt.toe.qd.je"
+    port: 6311
+    uuid: "07a657ca-1e36-4eb0-98bd-4f155b4f4115"
     flow: "xtls-rprx-vision"
     tls: true
     servername: "www.microsoft.com"
