@@ -418,7 +418,7 @@ proxies:
     type: http
     udp: true
     username: 'null'
-   - cipher: aes-256-gcm
+  - cipher: aes-256-gcm
     name: '[SS] 🇮🇹 意大利_01 - v2raydog.com - 166ms'
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
