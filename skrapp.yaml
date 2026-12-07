@@ -429,13 +429,6 @@ proxies:
     servername: "updates.cdn-apple.com"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
-  - name: "61122 13极限白嫖socks5🏳️未知"
-    type: "socks5"
-    server: "82.47.152.151"
-    port: 42000
-    udp: true
-    username: "userLjVB"
-    password: "Ks4Iab43"
   - name: "61122 1极限白嫖trojan🏳️未知"
     type: "trojan"
     server: "ipfast.kingmna.com"
@@ -722,24 +715,6 @@ proxies:
     cipher: "auto"
     udp: true
     network: "tcp"
-  - name: "61126 4极限白嫖vmess🏳️未知"
-    type: "vmess"
-    server: "172.236.252.162"
-    port: 443
-    uuid: "a7e26545-0fb8-4d50-94bc-3740d57a33e8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "tcp"
-  - name: "61126 5极限白嫖vmess🏳️未知"
-    type: "vmess"
-    server: "172.235.50.227"
-    port: 443
-    uuid: "a7e26545-0fb8-4d50-94bc-3740d57a33e8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "tcp"
   - name: "61126 1极限白嫖anytls🏳️未知"
     type: "anytls"
     server: "site.ddddd.site"
@@ -922,20 +897,6 @@ proxies:
       path: "/images"
       headers:
         Host: "uuu-3-8uuu.ccc3cosmo.top"
-  - name: "61127 4极限白嫖trojan🏳️未知"
-    type: "trojan"
-    server: "56e1f.cloudflare.182682.xyz"
-    port: 443
-    password: "c2cc86b4-4481-4807-ac9e-24e2d7041248"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "hkk-1-8hhh.ccc3cosmo.top"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/images"
-      headers:
-        Host: "hkk-1-8hhh.ccc3cosmo.top"
   - name: "61127 5极限白嫖trojan🏳️未知"
     type: "trojan"
     server: "23.227.38.10"
@@ -1168,20 +1129,6 @@ proxies:
     udp: true
     username: "x0dM1dTw"
     password: "ZWCdC3C1"
-  - name: "61201 极限白嫖vless🏳️未知"
-    type: "vless"
-    server: "edge.bookmai.com"
-    port: 443
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
-    udp: true
-    network: "tcp"
-    tls: true
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    servername: "mother-earth.fyi"
-    client-fingerprint: "chrome"
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
   - name: "61201 4极限白嫖http🏳️未知"
     type: "http"
     server: "54.37.231.212"
@@ -1502,13 +1449,6 @@ proxies:
     server: "104.129.203.85"
     port: 9480
     tls: false
-  - name: "61204 极限白嫖anytls🏳️未知"
-    type: "anytls"
-    server: "5641sdds.df6h451rh.xin"
-    port: 443
-    password: "0324fbc29561"
-    udp: true
-    sni: "images.ctfassets.net"
   - name: "61204 1极限白嫖vless🏳️未知"
     type: "vless"
     server: "my1.oh-node.com"
@@ -1715,17 +1655,6 @@ proxies:
     cipher: "auto"
     udp: true
     network: "http"
-  - name: "61206 3极限白嫖vless🏳️未知"
-    type: "vless"
-    server: "nl.alpheratzz.org"
-    port: 8443
-    uuid: "fedcf544-dc4f-4160-affc-d6aa35fc7e58"
-    udp: true
-    network: "tcp"
-    tls: true
-    servername: "api-v1-6b10251e.vmagnum.win"
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
   - name: "61206 6极限白嫖vless🏳️未知"
     type: "vless"
     server: "154.23.160.126"
@@ -1823,20 +1752,6 @@ proxies:
     servername: "ger10.starmy.store"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
-  - name: "61207 3极限白嫖vless🏳️未知"
-    type: "vless"
-    server: "196.196.149.13"
-    port: 25661
-    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
-    udp: true
-    network: "tcp"
-    tls: true
-    reality-opts:
-      public-key: "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4"
-      short-id: "515609a16c7e755d"
-    servername: "drive-spain.peregrine-sub.net"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
   - name: "61207 极限白嫖trojan🏳️未知"
     type: "trojan"
     server: "154.23.160.126"
@@ -1891,21 +1806,6 @@ proxies:
       path: "/hls/cctv5phd.m3u8"
       headers:
         Host: "guanwang.awsno.com"
-  - name: "61207 5极限白嫖vless🏳️未知"
-    type: "vless"
-    server: "188.190.23.120"
-    port: 443
-    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
-    udp: true
-    network: "grpc"
-    tls: true
-    reality-opts:
-      public-key: "KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI"
-      short-id: "f385d1e19e771e35"
-    servername: "6484e3g.ch3.nodegate.club"
-    client-fingerprint: "firefox"
-    grpc-opts:
-      grpc-service-name: "fbc9077ac9ef"
   - name: "61207 6极限白嫖vless🏳️未知"
     type: "vless"
     server: "3x.peanutblog.de5.net"
@@ -1920,19 +1820,6 @@ proxies:
       path: "/kjaiefjnamkc"
       headers:
         Host: "3x.peanutblog.de5.net"
-  - name: "61207 7极限白嫖vless🏳️未知"
-    type: "vless"
-    server: "35.212.159.236"
-    port: 59098
-    uuid: "d64cd1db-0720-4139-b366-ad6803ae53e3"
-    udp: true
-    network: "tcp"
-    tls: true
-    reality-opts:
-      public-key: "4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4"
-      short-id: "c7f3a060"
-    servername: "www.tesla.com"
-    client-fingerprint: "chrome"
   - name: "61207 8极限白嫖vless🏳️未知"
     type: "vless"
     server: "nl-ams-ovh-02.kolhoz.fuck-rkn.xyz"
@@ -1945,20 +1832,6 @@ proxies:
       public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
     servername: "crops-video.download"
     client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-  - name: "61207 9极限白嫖vless🏳️未知"
-    type: "vless"
-    server: "fr3.starmy.store"
-    port: 443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    udp: true
-    network: "tcp"
-    tls: true
-    reality-opts:
-      public-key: "7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0"
-      short-id: "ee91aef543760cea"
-    servername: "fr3.starmy.store"
-    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
   - name: "61207 10极限白嫖vless🏳️未知"
     type: "vless"
@@ -2078,14 +1951,8 @@ proxies:
     port: 443
     password: "96c05d38-f509-4968-8970-4a11918983ec"
     sni: "de.alderfield.apruxdomain.xyz"
-  - name: "61207 16极限白嫖vless🏳️未知"
-    type: "vless"
-    server: "196.240.125.230"
-    port: 8443
-    uuid: "fedcf544-dc4f-4160-affc-d6aa35fc7e58"
+  - name: "61207 2极限白嫖socks5🏳️未知"
+    type: "socks5"
+    server: "157.90.113.23"
+    port: 9052
     udp: true
-    network: "tcp"
-    tls: true
-    servername: "api-v1-6b10251e.vmagnum.win"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"

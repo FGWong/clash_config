@@ -346,29 +346,6 @@ proxies:
         tls: true
         type: http
         udp: true
-    -   alpn:
-            - h3
-            - h2
-            - http/1.1
-        client-fingerprint: ios
-        encryption: none
-        name: "\U0001F1FA\U0001F1F8US_69|343KB/s|GPT⁺-US|YT-US|NF|D+|GM-US|26%|R002-260618"
-        network: ws
-        packet-encoding: xudp
-        port: 2087
-        server: 104.18.1.1
-        servername: 1.proxy2.us.ci.
-        sub_tag: R002-260618
-        tls: true
-        type: vless
-        udp: true
-        uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-        ws-opts:
-            early-data-header-name: Sec-WebSocket-Protocol
-            headers:
-                Host: 1.proxy2.us.ci.
-            max-early-data: 2560
-            path: /
     -   name: "\U0001F1E9\U0001F1EADE_7|149KB/s|GPT⁺-DE|YT-US|NF|56%"
         port: 9002
         server: 158.173.154.1
@@ -383,12 +360,6 @@ proxies:
         tls: true
         type: http
         username: ""
-    -   name: "\U0001F1EE\U0001F1F9IT_2|442KB/s|GPT⁺-IT|2%"
-        port: 8090
-        server: 93.71.245.84
-        skip-cert-verify: true
-        tls: true
-        type: http
     -   name: "\U0001F1FA\U0001F1F8US_1|220KB/s|GPT⁺-US|YT-CN|NF"
         password: ""
         port: "443"
@@ -428,19 +399,6 @@ proxies:
         tls: true
         type: http
         username: null
-    -   alpn:
-            - h3
-        auth_str: dongtaiwang.com
-        down: "1000"
-        name: "\U0001F1E9\U0001F1EADE_2|661KB/s|GPT⁺-DE|YT-CN|NF|D+"
-        obfs: ""
-        port: 54177
-        protocol: udp
-        server: 5.83.129.90
-        skip-cert-verify: true
-        sni: apple.com
-        type: hysteria
-        up: "500"
     -   name: "\U0001F1F3\U0001F1F1NL_4|326KB/s|GPT⁺-NL|YT-NL|NF|GM-NL"
         port: 9002
         server: 84.17.47.125
@@ -512,12 +470,6 @@ proxies:
         tls: true
         type: http
         udp: true
-    -   name: "\U0001F1F8\U0001F1ECSG_3|559KB/s|NF-SG|R002-260618"
-        port: 9090
-        server: 104.248.151.93
-        sub_tag: R002-260618
-        type: http
-        udp: true
     -   name: "\U0001F1ED\U0001F1F7HR_1|297KB/s|GPT⁺-HR|YT-HR|NF|GM-HR|R002-260618"
         port: 443
         server: 154.47.29.174
@@ -532,11 +484,5 @@ proxies:
         skip-cert-verify: true
         sub_tag: R002-260618
         tls: true
-        type: http
-        udp: true
-    -   name: "\U0001F1F8\U0001F1ECSG_5|322KB/s|R002-260618"
-        port: 9090
-        server: 128.199.116.219
-        sub_tag: R002-260618
         type: http
         udp: true
