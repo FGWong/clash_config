@@ -1,149 +1,5 @@
 proxies:
   - client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    name: 🇯🇵JP²_1|8.2MB/s|20%|YT|X
-    network: tcp
-    port: 43149
-    reality-opts:
-      public-key: cvong7paE8XIzzbKWgV5iUruP1pBqI2IhMuBHc8c0UE
-      short-id: 15aa0ad4
-    server: zfapi.zalolink.com
-    servername: psstatic.cdn.bcebos.com
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    uuid: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: 61107 1极限白嫖vless🏳️未知
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    server: edge.bookmai.com
-    servername: mother-earth.fyi
-    skip-cert-verify: true
-    tls: true
-    type: vless
-    udp: true
-    uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  - client-fingerprint: chrome
-    name: 🇺🇸US²_5|2.4MB/s|0%|YT|X
-    network: tcp
-    packet-encoding: xudp
-    port: 8443
-    reality-opts:
-      public-key: 4g6gX0ueJap7pY_iTDx23h6bzo3KIOTcFzP1Uacn0QA
-      short-id: 4ad2e4e660550e43
-    server: 156.229.167.109
-    servername: github.githubassets.com
-    skip-cert-verify: true
-    tfo: false
-    tls: true
-    type: vless
-    uuid: eb8c97f7-a154-4442-91b0-54c0d055ad0b
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: 🇲🇽MX_1|1.1MB/s|37%|TK-SG|YT-MX|NF-MX|GPT⁺-MX|GM-MX|CL-MX|SP-MX
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: rsEOeimpWDYomTH1LDjPTMktj39p7yjPPZ1eG16yFRM
-      short-id: d78582da98f963c8
-      spider-x: /
-    server: 38.95.76.93
-    servername: www.amazon.com
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: 41562a67-08c0-434b-9eea-0be2b7a1a76d
-  - client-fingerprint: ios
-    flow: xtls-rprx-vision
-    name: 61114 987 🇺🇸 美国 0.93MB/s
-    network: tcp
-    port: 55688
-    reality-opts:
-      public-key: 6dqd0hqbC0bht9RtsYamvlYdMpxyUbk7uXw0xtO8DzQ
-      short-id: 865c1b2c
-    server: zfapi.zalolink.com
-    servername: bilibili-vn.biliimg.com
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: 🇺🇸US_6|3.0MB/s|GPT⁺-US|GM-LT|SP-MX
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: ReJYDmhM_L7Y-MzRirsSfUF5ohG-uY9qXGvp6T-ySHs
-      short-id: 82bea5d7
-      spider-x: /
-    server: jiang.jiangniao.de
-    servername: www.amazon.com
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: 68f014b7-e245-4528-890e-289f91d7c968
-  - client-fingerprint: ios
-    flow: xtls-rprx-vision
-    name: 61114 AU-Sydney-6976810-yepe
-    network: tcp
-    port: 54528
-    reality-opts:
-      public-key: 7GvJVbR6BRhtrc8-rcZvB8qTFUF1LPeM_MmoZ04mBxo
-      short-id: 54cca3c1c1c7
-    server: zfapi.zalolink.com
-    servername: www.apple.com
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  - name: 🇭🇰HK²_1|15.6MB/s|0%|YT|X|LastResult
-    password: 3b985d60-e252-4935-8e03-06afeb1144c9
-    port: 18000
-    server: 112.49.65.212
-    skip-cert-verify: true
-    sni: www.biliimg.com
-    tls: true
-    type: trojan
-    udp: true
-  - client-fingerprint: chrome
-    grpc-opts:
-      grpc-service-name: mobile.api.Event
-    name: 🇷🇺RU_4|248KB/s
-    network: grpc
-    port: 443
-    server: vps3.nemnogogo.com
-    servername: vps3.nemnogogo.com
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-    xudp: true
-  - alpn:
-    - h2
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-mode: gun
-      grpc-service-name: mobile.api.Event
-    name: 🇷🇺 俄罗斯 | RUS 2
-    network: grpc
-    port: 443
-    server: 201.51.12.98
-    servername: vps3.nemnogogo.com
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  - client-fingerprint: firefox
     name: '🇳🇱 荷兰 | NLD #4'
     network: xhttp
     port: 443
@@ -157,61 +13,6 @@ proxies:
     xhttp-opts:
       mode: auto
       path: /assets/nlrelay01/
-  - alpn:
-    - h3
-    - h2
-    - http/1.1
-    client-fingerprint: ios
-    name: 🇺🇸US_4|180KB/s|R002-260618
-    network: ws
-    packet-encoding: xudp
-    port: 2087
-    server: 104.18.1.1
-    servername: 1.proxy2.us.ci.
-    skip-cert-verify: false
-    sub_tag: R002-260618
-    tls: true
-    type: vless
-    udp: true
-    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-    ws-opts:
-      early-data-header-name: Sec-WebSocket-Protocol
-      headers:
-        Host: 1.proxy2.us.ci.
-      max-early-data: 2560
-      path: /
-  - alpn:
-    - http/1.1
-    client-fingerprint: chrome
-    name: '🇳🇱 荷兰 | NLD #2'
-    network: tcp
-    port: 443
-    server: base.hosamobenl.co.uk
-    servername: base.hosamobenl.co.uk
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: 667016ca-f02e-4b5f-bfc3-3d8ed81e9bec
-    ws-opts:
-      headers:
-        Host: base.hosamobenl.co.uk
-      path: /
-  - client-fingerprint: chrome
-    name: 🇵🇱PL_1|1.6MB/s
-    network: xhttp
-    port: 4443
-    server: bl1.nexfile.net
-    servername: bl1.nexfile.net
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: a35c508f-4d5d-4531-842e-6e9d43c762c0
-    xhttp-opts:
-      host: bl1.nexfile.net
-      mode: auto
-      path: /api/v1/sync/
   - name: 🇯🇵JP_1|152KB/s|R002-260618
     port: 443
     server: fan.571589.xyz
@@ -236,13 +37,6 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 🇭🇰HK_3|1.1MB/s
-    password: None
-    port: 31343
-    server: 120.232.204.58
-    skip-cert-verify: true
-    tls: true
-    type: http
   - name: 未知 (ClashNode)-799
     port: 443
     server: 185.140.209.235
@@ -278,14 +72,6 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 🇺🇸 美国(ClashNode)-1838
-    port: 443
-    server: 152.69.230.221
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
   - name: 🇯🇵JP_2|1.4MB/s|P002-260618
     port: 343
     server: 133.18.200.207
@@ -312,12 +98,6 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 🇻🇳VN_1|649KB/s
-    port: 8443
-    server: 14.225.71.128
-    skip-cert-verify: true
-    tls: true
-    type: http
   - name: 🇩🇪 德国(ClashNode)-835
     password: 'null'
     port: 443
@@ -337,14 +117,6 @@ proxies:
     type: http
     udp: true
     username: 'null'
-  - name: 🇩🇪 德国(ClashNode)-459
-    port: 443
-    server: 116.202.172.99
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
   - name: DE_speednode_0004
     port: 443
     server: 213.109.163.119
@@ -361,22 +133,6 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 🇺🇸US_2|2.4MB/s
-    port: 58764
-    server: 118.184.140.90
-    skip-cert-verify: true
-    tls: true
-    type: http
-  - name: 🇮🇪IE_1|302KB/s|K001-260618
-    password: None
-    port: 443
-    server: 34.249.214.108
-    skip-cert-verify: true
-    sub_tag: K001-260618
-    tls: true
-    type: http
-    udp: true
-    username: ''
   - name: 🇮🇹 意大利(ClashNode)-1145
     password: None
     port: 443
@@ -394,23 +150,6 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 🇮🇪IE_3|463KB/s|R002-260618
-    port: 443
-    server: 18.200.158.139
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-  - name: 🇩🇪 德国(ClashNode)-1074
-    password: None
-    port: 443
-    server: 87.106.223.158
-    skip-cert-verify: true
-    sub_tag: P002-260618
-    tls: true
-    type: http
-    udp: true
   - name: 🇫🇷FR_4|3.5MB/s
     password: 'null'
     port: 6103
@@ -422,14 +161,6 @@ proxies:
   - name: 🇫🇷FR_12|459KB/s|R002-260618
     port: 443
     server: 82.66.235.221
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-  - name: 🇳🇱 荷兰(ClashNode)-1662
-    port: 443
-    server: 5.255.125.187
     skip-cert-verify: true
     sub_tag: R002-260618
     tls: true
@@ -483,15 +214,6 @@ proxies:
     sub_tag: P002-260618
     tls: true
     type: http
-    udp: true
-  - auth: 8e014be8-8483-4e47-bc34-2ad046c81074
-    name: 🇭🇰 试用 1-香港 HY ×1x 限速100M-1J
-    password: 8e014be8-8483-4e47-bc34-2ad046c81074
-    port: 21537
-    server: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
-    skip-cert-verify: true
-    sni: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
-    type: hysteria2
     udp: true
   - name: 未知 (ClashNode)-1012
     port: 9002
@@ -668,15 +390,6 @@ proxies:
     tls: true
     type: http
     udp: true
-  - auth: 8e014be8-8483-4e47-bc34-2ad046c81074
-    name: 🇭🇰 试用 2-香港 HY ×1x 限速100M-1J
-    password: 8e014be8-8483-4e47-bc34-2ad046c81074
-    port: 21538
-    server: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
-    skip-cert-verify: true
-    sni: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
-    type: hysteria2
-    udp: true
   - name: 未知 (ClashNode)-872
     password: None
     port: 9002
@@ -705,48 +418,7 @@ proxies:
     type: http
     udp: true
     username: 'null'
-  - auth: fffe653d-e589-478e-ae74-52a58fb98abb
-    name: 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1I
-    password: fffe653d-e589-478e-ae74-52a58fb98abb
-    port: 21544
-    server: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com
-    skip-cert-verify: true
-    sni: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com
-    type: hysteria2
-    udp: true
-  - auth: fffe653d-e589-478e-ae74-52a58fb98abb
-    name: 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1I
-    password: fffe653d-e589-478e-ae74-52a58fb98abb
-    port: 21543
-    server: snasdhj.fanajkshy43.fandjlsadhlkadhlkqwdsadasjhas.com
-    skip-cert-verify: true
-    sni: snasdhj.fanajkshy43.fandjlsadhlkadhlkqwdsadasjhas.com
-    type: hysteria2
-    udp: true
-  - auth: fffe653d-e589-478e-ae74-52a58fb98abb
-    name: 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1I
-    password: fffe653d-e589-478e-ae74-52a58fb98abb
-    port: 21542
-    server: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com
-    skip-cert-verify: true
-    sni: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com
-    type: hysteria2
-    udp: true
-  - cipher: 2022-blake3-chacha20-poly1305
-    name: '🇩🇪 德国 | DEU #7'
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    port: 443
-    server: 47.254.175.2
-    type: ss
-    udp: true
-  - cipher: 2022-blake3-chacha20-poly1305
-    name: '🇩🇪 德国 | DEU #5'
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    port: 443
-    server: 47.254.143.251
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
+   - cipher: aes-256-gcm
     name: '[SS] 🇮🇹 意大利_01 - v2raydog.com - 166ms'
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
@@ -783,15 +455,6 @@ proxies:
     port: 19999
     server: 202.50.253.99
     type: ss
-  - name: 🇺🇸US_4|1.6MB/s|0%|TK-TTP|YT-US|NF-US|D+-GB|GPT⁺-US|GM-US|CL-US|SP-US
-    network: tcp
-    port: 43125
-    server: www.777061.xyz
-    skip-cert-verify: false
-    tls: false
-    type: vless
-    udp: true
-    uuid: 139c00ef-8920-4493-d6eb-28d3e3372f6e
   - cipher: aes-256-gcm
     name: 61031 5 🇪🇸 西班牙 0.13MB/s
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -812,208 +475,3 @@ proxies:
     port: 19999
     server: 202.50.253.90
     type: ss
-  - cipher: 2022-blake3-chacha20-poly1305
-    name: 🇩🇪DE_2|1.5MB/s
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    port: 443
-    server: 47.254.169.3
-    type: ss
-    udp: true
-  - alpn:
-    - h3
-    assigned_slot: 4
-    fingerprint: 88d1e16ec3779f06c503bdd71ca88e3d6f90c850078f972ef53e17cda265b7f0
-    is_landing: false
-    name: 🇺🇸US_3|3.3MB/s|3%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US
-    password: 1ef35604-78e1-4dde-f349-7f38267026c3
-    path: direct
-    port: 28040
-    server: www.777064.xyz
-    skip-cert-verify: false
-    slot: 4
-    sni: www.777064.xyz
-    type: hysteria2
-    udp: true
-  - alterId: 0
-    cipher: auto
-    name: 🇯🇵JP_2|6.9MB/s|0%|TK-SG|YT-JP|NF|GPT⁺-JP|GM-JP|CL-JP|SP-JP
-    network: tcp
-    packet-encoding: xudp
-    port: 443
-    server: 47.99.219.144
-    tls: false
-    type: vmess
-    udp: true
-    uuid: 291b5d4a-19ee-4f22-91df-4dc43850b970
-  - ip: 172.16.0.2/32
-    keepalive: '5'
-    mtu: 1280
-    name: 🇨🇳CN_3|3.5MB/s
-    persistent-keepalive: '5'
-    port: 4500
-    private-key: AF2nx4tmsO5yJFZHnTkUxGAcnWMhKUWrhfCgJJ79Ylg=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    reserved:
-    - 4
-    - 150
-    - 196
-    server: 162.159.192.3
-    type: wireguard
-    udp: true
-    wnoise: quic
-    wnoisecount: '5'
-    wnoisedelay: '5'
-    wpayloadsize: 40-90
-  - ip: 172.16.0.2/32
-    ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827/128
-    keepalive: '25'
-    mtu: 1280
-    name: 🇨🇳CN_2|255KB/s
-    persistent-keepalive: '25'
-    port: 7156
-    private-key: uJRcdmVElvOV+o6BUW0D6tn/kltIIETT1bt2i7M75nQ=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    reserved:
-    - 75
-    - 52
-    - 97
-    server: 8.6.112.233
-    type: wireguard
-    udp: true
-  - ip: 172.16.0.2/32
-    ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-    mtu: 1280
-    name: 🇨🇳CN_2|1.1MB/s
-    port: 928
-    private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    reserved:
-    - 0
-    - 0
-    - 0
-    server: 8.6.112.23
-    type: wireguard
-    udp: true
-  - auth: 8e014be8-8483-4e47-bc34-2ad046c81074
-    name: 🇺🇸 试用 4-美国 HY ×1x 限速100M-1J
-    password: 8e014be8-8483-4e47-bc34-2ad046c81074
-    port: 21540
-    server: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com
-    skip-cert-verify: true
-    sni: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com
-    type: hysteria2
-    udp: true
-  - http-opts:
-      headers:
-        Host:
-        - https://www.cloudflare.com
-      method: GET
-      path:
-      - /
-    name: '🇩🇪 德国 | DEU #14'
-    network: http
-    port: 42275
-    server: 91.98.221.107
-    skip-cert-verify: false
-    tls: false
-    type: vless
-    udp: true
-    uuid: aa3e4b64-c119-44be-b0f3-f88293705e37
-  - name: 🇰🇷KR_3|2.8MB/s
-    port: 80
-    server: 211.188.55.218
-    skip-cert-verify: true
-    type: http
-  - http-opts:
-      headers:
-        Host:
-        - tgju.org
-      method: GET
-      path:
-      - /@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---
-    name: '🇩🇪 德国 | DEU #11'
-    network: http
-    port: 45697
-    server: static.72.244.109.65.clients.your-server.de
-    skip-cert-verify: false
-    tls: false
-    type: vless
-    udp: true
-    uuid: d4733b8c-4555-4332-a742-01d34f148dd6
-  - alpn:
-    - ''
-    alterId: 0
-    cipher: auto
-    http-opts:
-      headers:
-        Host:
-        - https://www.cloudflare.com
-      method: GET
-      path:
-      - /
-    name: '🇩🇪 德国 | DEU #13'
-    network: http
-    port: 58804
-    server: 91.98.221.107
-    skip-cert-verify: true
-    tls: false
-    type: vmess
-    udp: true
-    uuid: aa3e4b64-c119-44be-b0f3-f88293705e37
-    xudp: true
-  - name: 🇰🇷KR_6|4.6MB/s
-    port: 80
-    server: 211.188.69.153
-    skip-cert-verify: true
-    type: http
-  - auth: a35c508f-4d5d-4531-842e-6e9d43c762c0
-    name: '🇧🇾 BY_01 #1'
-    password: a35c508f-4d5d-4531-842e-6e9d43c762c0
-    port: 4444
-    server: bl1.nexfile.net
-    skip-cert-verify: true
-    sni: bl1.nexfile.net
-    tls: false
-    type: hysteria2
-    udp: true
-  - name: 🇺🇸US_16|2.1MB/s
-    port: 9443
-    server: 104.129.203.244
-    skip-cert-verify: true
-    type: http
-  - name: 🇰🇷KR_5|2.4MB/s
-    port: 80
-    server: 211.188.38.254
-    skip-cert-verify: true
-    type: http
-  - name: 🇺🇸US_19|1.9MB/s
-    port: 9480
-    server: 104.129.203.244
-    skip-cert-verify: true
-    type: http
-  - name: 🇰🇷KR_4|1.5MB/s
-    port: 80
-    server: 211.188.59.191
-    skip-cert-verify: true
-    type: http
-  - alpn:
-    - ''
-    alterId: 0
-    cipher: auto
-    http-opts:
-      headers:
-        Host:
-        - www.tno.nl
-      method: GET
-      path:
-      - /
-    name: '🇩🇪 德国 | DEU #2'
-    network: http
-    port: 8880
-    server: free3.familysharing.ir
-    skip-cert-verify: true
-    tls: false
-    type: vmess
-    udp: true
-    uuid: 04cacf0a-46d5-81b3-874d-460d7a36c036
-    xudp: true
